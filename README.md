@@ -2,6 +2,9 @@
 
 UtiliSave is built on a hardened **Python/Flask** backend orchestrated by a **four-agent LangGraph pipeline**, **Linear SHAP explainability**, **Fairlearn bias auditing**, **RBAC governance**, and an embedded **SQLite** compliance store—containerized with **Docker** and **Gunicorn** behind a **Caddy** reverse proxy with automatic HTTPS.
 
+Do check out the app link (English working fine with synthetic data): https://64-227-162-240.sslip.io/
+App demo video link: https://drive.google.com/file/d/1iNX106uVRDZj8DXlE5N9Ba07O7-ekAjo/view?usp=sharing
+
 ## 🛠️ Tech Stack
 
 | Layer | Technologies | Role in UtiliSave |
